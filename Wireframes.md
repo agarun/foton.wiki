@@ -15,3 +15,6 @@
 
 ## Upload
 ![upload](https://i.imgur.com/A78va4k.png)
+
+## Discover
+![discover](https://i.imgur.com/YYo5rcK.png)

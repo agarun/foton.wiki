@@ -19,7 +19,7 @@
         name: 'Rosalia',
         coverPhoto: '/some/url/cover-photo-925.png',
         photoIds: [21],
-        photoLikeIds: [1]
+        photoLikeIds: [1],
         currentUserFollows: false,
       },
     },

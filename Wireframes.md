@@ -1,5 +1,5 @@
 ## Landing Page
-Components: `MainLanding`, `Nav` (`HeaderLogo`, `HeaderLinks`, `Search`, `NavSessionContainer`, `NavSession`)
+Components: `MainLanding`, `Nav` (`NavSearch`, `NavLogo`, `NavLinks`, `NavSession`)
 ![landing-page](https://i.imgur.com/aJpkWgl.png)
 
 ## Sessions

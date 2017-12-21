@@ -21,9 +21,11 @@
 (1) Sticky sidebar varies by page (Profile, Feed, Discover).   
 (2) Search, Upload displays vary by page.
 
-## Session
-+ `SessionFormContainer`, `SessionForm`
-  + Routes: /login and /signup
+## Auth: Create User & Session
++ `LoginFormContainer`, `LoginForm`
+  + Routes: /login
++ `SignoutFormContainer`, `SignoutForm`
+  + Routes: /signup
 
 **Session Details**:  
 Handle errors for both forms.

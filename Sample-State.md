@@ -1,6 +1,7 @@
 ```javascript
 // TODO: should follows table data be available on `users` in the front end 
-// (e.g. followerIds & followedByIds) or only the db? 😞
+// (e.g. followerIds & followedByIds) or only the db? front end if I want to 
+// show follower & followed counts?
 {
   entities: {
     users: {

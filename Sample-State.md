@@ -1,4 +1,5 @@
 ```javascript
+// TODO: should follows table data be available on `users` in the front end (e.g. followerIds & followedByIds) or only the db? 😞
 {
   entities: {
     users: {
@@ -9,8 +10,6 @@
         coverPhoto: '/some/url/cover-photo-674.png',
         photoIds: [65, 23],
         photoLikeIds: [2],
-        followerIds: [5],
-        followedByIds: [],
         currentUserFollows: true,
       },
       13: {
@@ -20,8 +19,6 @@
         coverPhoto: '/some/url/cover-photo-925.png',
         photoIds: [21],
         photoLikeIds: [1]
-        followerIds: [72],
-        followedByIds: [16],
         currentUserFollows: false,
       },
     },
@@ -64,9 +61,7 @@
       username: 'olafur',
       coverPhoto: '/some/url/cover-photo-15322.png',
       photoIds: [],
-      photoLikeIds: [],
-      followerIds: [],
-      followedByIds: [],
+      photoLikeIds: [16],
       currentUserFollows: false,
     },
   },

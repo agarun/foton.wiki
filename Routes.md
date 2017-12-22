@@ -8,13 +8,13 @@
 + `/feed` - alias for photo feed
 + `/about` - site info (linked to via the navbar and footer)
 + `/login`  
-+ `/signout`  
++ `/signup`  
 + `/:username` - user profile 
 + `/:username/manage` - manage (i.e. edit) photos  
-+ `/:username/following`- user following list (modal)
-+ `/:username/followers`- user followers list (modal)
-+ `/photos/:photoId` - photo display (modal)   
-+ `/upload` - upload box (modal)   
++ ~~`/:username/following`- user following list (modal)~~
++ ~~`/:username/followers`- user followers list (modal)~~
++ ~~`/photos/:photoId` - photo display (modal)~~  
++ ~~`/upload` - upload box (modal)~~   
 
 **Bonus**  
 + `/discover` - if signed in, see photos prioritized by liked tags, else see random photos
@@ -44,7 +44,7 @@
 + `DELETE /api/photos/:photoId/unlike`
 
 **Bonus** 
-### `tags & taggings`
+### TODO: `tags & taggings`
 + `GET /api/photos/:photoId/tags` - list a photo's tags  
 + `GET /api/tags/:tagId` - list all photos for a specific tag  
 + `POST /api/photos/:photoId/tags` - add a tag to a photo   

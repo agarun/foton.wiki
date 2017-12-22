@@ -11,7 +11,9 @@
         name: 'Sevda',
         coverPhoto: '/some/url/cover-photo-674.png',
         photoIds: [65, 23],
-        photoLikeIds: [2],
+        likedPhotoIds: [2],
+        followerIds: [5, 12],
+        followeeIds: [],
         currentUserFollows: true,
       },
       13: {
@@ -20,7 +22,9 @@
         name: 'Rosalia',
         coverPhoto: '/some/url/cover-photo-925.png',
         photoIds: [21],
-        photoLikeIds: [1],
+        likedPhotoIds: [1],
+        followerIds: [15],
+        followeeIds: [21, 33, 35],
         currentUserFollows: false,
       },
     },
@@ -58,13 +62,9 @@
     uploadForm: ['Give your photo a title and URL.'],
   },
   session: {
-    currentUser: { // user is in `session` slice but not `users` slice
+    currentUser: { // user is also in `users` slice
       id: 8,
       username: 'olafur',
-      coverPhoto: '/some/url/cover-photo-15322.png',
-      photoIds: [],
-      photoLikeIds: [16],
-      currentUserFollows: false,
     },
   },
 }

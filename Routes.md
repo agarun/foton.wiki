@@ -17,7 +17,7 @@
 + `/upload` - upload box (modal)   
 
 **Bonus**  
-`/discover` - if signed in, see photos prioritized by liked tags, else see random photos
++ `/discover` - if signed in, see photos prioritized by liked tags, else see random photos
 
 ## API Endpoints
 ### `session`

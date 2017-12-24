@@ -45,10 +45,8 @@
 
 **Bonus** 
 ### TODO: `tags & taggings`
-+ `GET /api/photos/:photoId/tags` - list a photo's tags  
++ ~~`GET /api/photos/:photoId/tags` - list a photo's tags~~ available by association
 + `GET /api/tags/:tagId` - list all photos for a specific tag  
 + `POST /api/photos/:photoId/tags` - add a tag to a photo   
-+ `PATCH /api/photos/:photoId/tags` - update a photo's tags   
 + `DELETE /api/photos/:photoId/tags` - delete a photo's tags   
 + `POST /api/taggings` - create entry in join table between photo & tag  
-+ `DELETE /api/taggings/:taggingsId`   

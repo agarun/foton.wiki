@@ -1,0 +1,74 @@
+### `users`
+|    Column Name    | Data Type |       Constraints       |
+|------------------:|:---------:|:------------------------|
+|              `id` |  integer  | not null, pkey          |
+|        `username` |   string  | not null, index, unique |
+| `password_digest` |   string  | not null                |
+|   `session_token` |   string  | not null, index, unique |
+|   `profile_photo` |   string  |                         |
+|     `cover_photo` |  integer  | fkey                    |
+|   `bio` |   string  |                         |
+|   `location` |   string  |                         |
+|      `created_at` |   datetime  | not null                |
+|      `updated_at` |   datetime  | not null                |
+
+
++ `profile_photo` is a custom upload
++ `cover_photo` is chosen from existing uploads
+
+
+### `photos`
+|    Column Name    | Data Type |       Constraints       |
+|------------------:|:---------:|:------------------------|
+|              `id` |  integer  | not null, pkey          |
+|        `author_id` |   integer  | not null, index, fkey |
+| `photo_url` |   string  | not null                |
+|   `description` |   string  |  |
+|      `created_at` |   datetime  | not null                |
+|      `updated_at` |   datetime  | not null                |
+
++ `author_id` references `users`
+
+### `follows`
+|    Column Name    | Data Type |       Constraints       |
+|------------------:|:---------:|:------------------------|
+|              `id` |  integer  | not null, pkey          |
+|        `follower_id` |   integer  | not null, index, fkey |
+| `followee_id` |   integer  | not null, index, fkey        |
+|      `created_at` |   datetime  | not null                |
+|      `updated_at` |   datetime  | not null                |
+
++ `follower_id` and `followee_id` reference `users`
++ unique index on `follower_id` and `followee_id`
+
+### `likes`
+|    Column Name    | Data Type |       Constraints       |
+|------------------:|:---------:|:------------------------|
+|              `id` |  integer  | not null, pkey          |
+|        `author_id` |   integer  | not null, index, fkey |
+| `photo_id` |   integer  | not null, index, fkey        |
+|      `created_at` |   datetime  | not null                |
+|      `updated_at` |   datetime  | not null                |
+
++ `author_id` references `users` 
++ `photo_id` references `photos`
++ unique index on `author_id` and `photo_id`
+
+## bonus
+### `tags`
+|    Column Name    | Data Type |       Constraints       |
+|------------------:|:---------:|:------------------------|
+|              `id` |  integer  | not null, pkey          |
+|        `photo_id` |   integer  | not null, index, fkey |
+| `title` |   string  | not null        |
+|      `created_at` |   datetime  | not null                |
+|      `updated_at` |   datetime  | not null                |
+
+### `taggings`
+|    Column Name    | Data Type |       Constraints       |
+|------------------:|:---------:|:------------------------|
+|              `id` |  integer  | not null, pkey          |
+|        `photo_id` |   integer  | not null, index, fkey |
+| `tag_id` |   string  | not null        |
+|      `created_at` |   datetime  | not null                |
+|      `updated_at` |   datetime  | not null                |

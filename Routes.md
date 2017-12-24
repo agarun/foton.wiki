@@ -11,10 +11,11 @@
 + `/signup`  
 + `/:username` - user profile 
 + `/:username/manage` - manage (i.e. edit) photos  
-+ ~~`/:username/following`- user following list (modal)~~
-+ ~~`/:username/followers`- user followers list (modal)~~
-+ ~~`/photos/:photoId` - photo display (modal)~~  
-+ ~~`/upload` - upload box (modal)~~   
+
+**Details**:  
++ User's following & followers list available in React modals.   
++ The upload dialog is also a React modal.  
++ Photo display has a custom route (accessible/linked to by `/photos/:photoId`) and opens a modal gallery. [Example](https://github.com/ReactTraining/react-router/blob/master/website/modules/examples/ModalGallery.js)
 
 **Bonus**  
 + `/discover` - if signed in, see photos prioritized by liked tags, else see random photos
@@ -44,8 +45,8 @@
 + `DELETE /api/photos/:photoId/unlike`
 
 **Bonus** 
-### TODO: `tags & taggings`
-+ ~~`GET /api/photos/:photoId/tags` - list a photo's tags~~ available by association
+### `tags & taggings`
++ ~~`GET /api/photos/:photoId/tags` - list a photo's tags~~ Photo's tags available by association.
 + `GET /api/tags/:tagId` - list all photos for a specific tag  
 + `POST /api/photos/:photoId/tags` - add a tag to a photo   
 + `DELETE /api/photos/:photoId/tags` - delete a photo's tags   

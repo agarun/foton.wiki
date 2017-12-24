@@ -54,7 +54,7 @@
 + `photo_id` references `photos`
 + unique index on `author_id` and `photo_id`
 
-## bonus
+## Bonus
 ### `tags`
 |    Column Name    | Data Type |       Constraints       |
 |------------------:|:---------:|:------------------------|

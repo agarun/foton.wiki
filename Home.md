@@ -6,4 +6,4 @@ Foton is a single-page photo-sharing app built in Rails, React, & Redux, and ins
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
-+ [Schema](schema)
++ [Database Schema](database-schema)

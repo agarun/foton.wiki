@@ -59,8 +59,7 @@
 |    Column Name    | Data Type |       Constraints       |
 |------------------:|:---------:|:------------------------|
 |              `id` |  integer  | not null, pkey          |
-|        `photo_id` |   integer  | not null, index, fkey |
-| `title` |   string  | not null        |
+| `name` |   string  | not null        |
 |      `created_at` |   datetime  | not null                |
 |      `updated_at` |   datetime  | not null                |
 
@@ -68,7 +67,10 @@
 |    Column Name    | Data Type |       Constraints       |
 |------------------:|:---------:|:------------------------|
 |              `id` |  integer  | not null, pkey          |
-|        `photo_id` |   integer  | not null, index, fkey |
-| `tag_id` |   string  | not null        |
+|        `photo_id` |   integer  | not null, index, fkey, unique  |
+| `tag_id` |   integer  | not null, index, fkey, unique        |
 |      `created_at` |   datetime  | not null                |
 |      `updated_at` |   datetime  | not null                |
+
++ unique index on `tag_id` and `photo_id`
++ index on `photo_id`

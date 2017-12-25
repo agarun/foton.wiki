@@ -6,15 +6,13 @@
 | `password_digest` |   string  | not null                |
 |   `session_token` |   string  | not null, index, unique |
 |   `profile_photo` |   string  |                         |
-|     `cover_photo` |  integer  | fkey                    |
 |   `bio` |   string  |                         |
 |   `location` |   string  |                         |
 |      `created_at` |   datetime  | not null                |
 |      `updated_at` |   datetime  | not null                |
 
 
-+ `profile_photo` is a custom upload
-+ `cover_photo` is chosen from existing uploads
++ `profile_photo` is a custom upload that isn't available for editing or viewing on the user's profile, but can be replaced by uploading another profile photo
 
 
 ### `photos`
@@ -24,10 +22,13 @@
 |        `author_id` |   integer  | not null, index, fkey |
 | `photo_url` |   string  | not null                |
 |   `description` |   string  |  |
+| `is_cover_photo` | boolean | default: false
 |      `created_at` |   datetime  | not null                |
 |      `updated_at` |   datetime  | not null                |
 
 + `author_id` references `users`
++ when `is_cover_photo` is true, the `author_id` is using the photo as their cover photo
+  + a user `has_one cover_photo -> { where is_cover_photo: true }` (`has_one` [scoping](https://apidock.com/rails/ActiveRecord/Associations/ClassMethods/has_one))
 
 ### `follows`
 |    Column Name    | Data Type |       Constraints       |

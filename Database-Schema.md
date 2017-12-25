@@ -22,7 +22,7 @@
 |        `author_id` |   integer  | not null, index, fkey |
 | `photo_url` |   string  | not null                |
 |   `description` |   string  |  |
-| `is_cover_photo` | boolean | default: false
+| `is_cover_photo` | boolean | default: false, unique for `author_id`
 |      `created_at` |   datetime  | not null                |
 |      `updated_at` |   datetime  | not null                |
 

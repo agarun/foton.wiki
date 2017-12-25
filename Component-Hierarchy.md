@@ -24,7 +24,7 @@
 ## Auth: Create User & Session
 + `LoginFormContainer`, `LoginForm`
   + Routes: /login
-+ `SignoutFormContainer`, `SignoutForm`
++ `SignupFormContainer`, `SignupForm`
   + Routes: /signup
 
 **Session Details**:  

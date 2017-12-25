@@ -1,4 +1,4 @@
-**[Foton](https://fotons.herokuapp.com/)** is a single-page photo-sharing app built in Rails, React, & Redux, and inspired by 500px & Instagram.
+**[Foton](https://fotons.herokuapp.com/)** is a photo-sharing app built in Rails, React, & Redux. It is a SPA clone of 500px.
 
 ## Design Documents
 + [MVP List](mvp)

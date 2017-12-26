@@ -25,10 +25,8 @@
 (2) Search, Upload displays vary by page.
 
 ## Auth: Create User & Session
-+ `LoginFormContainer`, `LoginForm`
-  + Routes: /login
-+ `SignupFormContainer`, `SignupForm`
-  + Routes: /signup
++ `SessionFormContainer`, `SessionForm`
+  + Reusable component. Routes: /login and /signup
 
 **Session Details**:  
 Handle errors for both forms.

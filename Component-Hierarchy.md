@@ -12,10 +12,13 @@
 
 ## Nav
 + `Nav`
-  + `NavSearch`
   + `NavLogo`
   + `NavLinks`
-  + `NavSession`
+  + `NavContent`
+    +  Conditionally render relevant content.
+    + Landing Page: `NavSession` only (one of either 'Log in' or 'Sign up')
+    + When logged out: `NavSearch`, `NavSession` 
+    + When logged in: `NavSearch`, `NavProfile`
 
 **Nav Details**:  
 (1) Sticky sidebar varies by page (Profile, Feed, Discover).   

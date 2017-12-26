@@ -26,7 +26,7 @@
 
 ## Auth: Create User & Session
 + `SessionFormContainer`, `SessionForm`
-  + Reusable component. Routes: /login and /signup
+  + Conditionally handles routes /login and /signup
 
 **Session Details**:  
 Handle errors for both forms.

@@ -6,7 +6,7 @@
 | `password_digest` |   string  | not null                |
 |   `session_token` |   string  | not null, index, unique |
 |   `profile_photo` |   string  |                         |
-|   `bio` |   string  |                         |
+|   `bio` |   text |                         |
 |   `location` |   string  |                         |
 |      `created_at` |   datetime  | not null                |
 |      `updated_at` |   datetime  | not null                |
@@ -21,7 +21,7 @@
 |              `id` |  integer  | not null, pkey          |
 |        `author_id` |   integer  | not null, index, fkey |
 | `photo_url` |   string  | not null                |
-|   `description` |   string  |  |
+|   `description` |   text |  |
 | `is_cover_photo` | boolean | default: false, unique for `author_id`
 |      `created_at` |   datetime  | not null                |
 |      `updated_at` |   datetime  | not null                |

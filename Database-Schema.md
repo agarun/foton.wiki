@@ -60,7 +60,7 @@
 |    Column Name    | Data Type |       Constraints       |
 |------------------:|:---------:|:------------------------|
 |              `id` |  integer  | not null, pkey          |
-| `name` |   string  | not null        |
+| `name` |   string  | not null, unique        |
 |      `created_at` |   datetime  | not null                |
 |      `updated_at` |   datetime  | not null                |
 

@@ -49,14 +49,16 @@
     },
   },
   ui: {
-    loading: boolean,
-    uploading: boolean,
-    userProfileDropdown: boolean,
+    isFetching: boolean,
+    userProfileDropdown: { showDropdown: false },
+    upload: { showModal: false },
+    followers: { showModal: false },
+    following: { showModal: false },
   },
   errors: {
-    login: ['Invalid username or password.'],
+    session: { username: ['invalid characters'], password: ['must be between 6 and 24 characters long'] },
     permission: ['You do not have permission for that action.'],
-    uploadForm: ['Give your photo a title and URL.'],
+    upload: ['invalid file type, only accepting .jpg, .png'],
   },
   session: {
     currentUser: { // user is also in `users` slice

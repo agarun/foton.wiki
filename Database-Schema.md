@@ -21,6 +21,7 @@
 |              `id` |  integer  | not null, pkey          |
 |        `author_id` |   integer  | not null, index, fkey |
 | `photo_url` |   string  | not null                |
+|   `title` |   string |  |
 |   `description` |   text |  |
 | `is_cover_photo` | boolean | default: false, unique for `author_id`
 |      `created_at` |   datetime  | not null                |
